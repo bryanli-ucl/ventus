@@ -6,7 +6,7 @@ namespace ventus::common {
 
 using namespace ventus::common::types;
 
-/// @brief remove reference
+/// remove reference
 template <typename T> struct remove_reference {
     using type = T;
 };

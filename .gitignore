@@ -1,8 +1,10 @@
+# Editor and local tooling
 .vscode/
-obj/
+.VSCodeCounter/
 
+# Build output
+obj/
 *.o
 *.bin
 *.iso
-
 
